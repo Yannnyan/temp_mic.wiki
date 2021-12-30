@@ -1,0 +1,1 @@
+This is a pdf contains usefull information for working with git
